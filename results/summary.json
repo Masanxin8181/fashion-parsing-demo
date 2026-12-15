@@ -1,0 +1,675 @@
+{
+  "detection_model": "torchvision fasterrcnn_resnet50_fpn (COCO)",
+  "segmentation_model": "torchvision deeplabv3_resnet50 (COCO/VOC)",
+  "clothing_parse_model": "mattmdjaga/segformer_b2_clothes",
+  "confidence_threshold": 0.6,
+  "target_classes": [
+    "backpack",
+    "handbag",
+    "person",
+    "suitcase"
+  ],
+  "images": [
+    {
+      "image": "1.jpg",
+      "size": [
+        526,
+        1440
+      ],
+      "detections": [
+        {
+          "name": "person",
+          "score": 0.9947447776794434,
+          "box": [
+            18.967214584350586,
+            31.322227478027344,
+            461.7731018066406,
+            1397.2913818359375
+          ]
+        }
+      ],
+      "person_mask_ratio": 0.5294,
+      "detection_time_s": 1.83,
+      "segmentation_time_s": 3.93,
+      "clothing_parse": {
+        "model": "mattmdjaga/segformer_b2_clothes",
+        "classes": {
+          "0": {
+            "label": 0,
+            "name": "背景",
+            "pixels": 359173,
+            "pixel_ratio": 0.474193
+          },
+          "2": {
+            "label": 2,
+            "name": "头发",
+            "pixels": 20139,
+            "pixel_ratio": 0.026588
+          },
+          "4": {
+            "label": 4,
+            "name": "上衣",
+            "pixels": 166217,
+            "pixel_ratio": 0.219446
+          },
+          "6": {
+            "label": 6,
+            "name": "裤子",
+            "pixels": 138769,
+            "pixel_ratio": 0.183208
+          },
+          "8": {
+            "label": 8,
+            "name": "腰带",
+            "pixels": 187,
+            "pixel_ratio": 0.000247
+          },
+          "9": {
+            "label": 9,
+            "name": "左鞋",
+            "pixels": 2121,
+            "pixel_ratio": 0.0028
+          },
+          "10": {
+            "label": 10,
+            "name": "右鞋",
+            "pixels": 4412,
+            "pixel_ratio": 0.005825
+          },
+          "11": {
+            "label": 11,
+            "name": "面部",
+            "pixels": 12104,
+            "pixel_ratio": 0.01598
+          },
+          "14": {
+            "label": 14,
+            "name": "左臂",
+            "pixels": 1107,
+            "pixel_ratio": 0.001462
+          },
+          "15": {
+            "label": 15,
+            "name": "右臂",
+            "pixels": 2813,
+            "pixel_ratio": 0.003714
+          },
+          "17": {
+            "label": 17,
+            "name": "围巾",
+            "pixels": 50398,
+            "pixel_ratio": 0.066537
+          }
+        },
+        "garment_classes": {
+          "4": {
+            "label": 4,
+            "name": "上衣",
+            "pixels": 166217,
+            "pixel_ratio": 0.219446
+          },
+          "6": {
+            "label": 6,
+            "name": "裤子",
+            "pixels": 138769,
+            "pixel_ratio": 0.183208
+          },
+          "8": {
+            "label": 8,
+            "name": "腰带",
+            "pixels": 187,
+            "pixel_ratio": 0.000247
+          },
+          "9": {
+            "label": 9,
+            "name": "左鞋",
+            "pixels": 2121,
+            "pixel_ratio": 0.0028
+          },
+          "10": {
+            "label": 10,
+            "name": "右鞋",
+            "pixels": 4412,
+            "pixel_ratio": 0.005825
+          },
+          "17": {
+            "label": 17,
+            "name": "围巾",
+            "pixels": 50398,
+            "pixel_ratio": 0.066537
+          }
+        },
+        "garment_pixel_ratio": 0.478063,
+        "parse_time_s": 1.26
+      }
+    },
+    {
+      "image": "2.jpg",
+      "size": [
+        1080,
+        1610
+      ],
+      "detections": [
+        {
+          "name": "person",
+          "score": 0.9984070658683777,
+          "box": [
+            283.095947265625,
+            0.0,
+            813.3636474609375,
+            1539.4764404296875
+          ]
+        }
+      ],
+      "person_mask_ratio": 0.3091,
+      "detection_time_s": 2.22,
+      "segmentation_time_s": 2.06,
+      "clothing_parse": {
+        "model": "mattmdjaga/segformer_b2_clothes",
+        "classes": {
+          "0": {
+            "label": 0,
+            "name": "背景",
+            "pixels": 1202828,
+            "pixel_ratio": 0.691758
+          },
+          "4": {
+            "label": 4,
+            "name": "上衣",
+            "pixels": 300686,
+            "pixel_ratio": 0.172927
+          },
+          "6": {
+            "label": 6,
+            "name": "裤子",
+            "pixels": 183582,
+            "pixel_ratio": 0.10558
+          },
+          "9": {
+            "label": 9,
+            "name": "左鞋",
+            "pixels": 10976,
+            "pixel_ratio": 0.006312
+          },
+          "10": {
+            "label": 10,
+            "name": "右鞋",
+            "pixels": 11755,
+            "pixel_ratio": 0.00676
+          },
+          "11": {
+            "label": 11,
+            "name": "面部",
+            "pixels": 7413,
+            "pixel_ratio": 0.004263
+          },
+          "13": {
+            "label": 13,
+            "name": "右腿",
+            "pixels": 104,
+            "pixel_ratio": 6e-05
+          },
+          "14": {
+            "label": 14,
+            "name": "左臂",
+            "pixels": 6800,
+            "pixel_ratio": 0.003911
+          },
+          "15": {
+            "label": 15,
+            "name": "右臂",
+            "pixels": 5585,
+            "pixel_ratio": 0.003212
+          },
+          "16": {
+            "label": 16,
+            "name": "包",
+            "pixels": 9071,
+            "pixel_ratio": 0.005217
+          }
+        },
+        "garment_classes": {
+          "4": {
+            "label": 4,
+            "name": "上衣",
+            "pixels": 300686,
+            "pixel_ratio": 0.172927
+          },
+          "6": {
+            "label": 6,
+            "name": "裤子",
+            "pixels": 183582,
+            "pixel_ratio": 0.10558
+          },
+          "9": {
+            "label": 9,
+            "name": "左鞋",
+            "pixels": 10976,
+            "pixel_ratio": 0.006312
+          },
+          "10": {
+            "label": 10,
+            "name": "右鞋",
+            "pixels": 11755,
+            "pixel_ratio": 0.00676
+          },
+          "16": {
+            "label": 16,
+            "name": "包",
+            "pixels": 9071,
+            "pixel_ratio": 0.005217
+          }
+        },
+        "garment_pixel_ratio": 0.296796,
+        "parse_time_s": 1.24
+      }
+    },
+    {
+      "image": "3.jpg",
+      "size": [
+        551,
+        1440
+      ],
+      "detections": [
+        {
+          "name": "person",
+          "score": 0.9984918832778931,
+          "box": [
+            26.568288803100586,
+            34.82532501220703,
+            494.6931457519531,
+            1435.1727294921875
+          ]
+        },
+        {
+          "name": "handbag",
+          "score": 0.8281916975975037,
+          "box": [
+            34.22111892700195,
+            246.94371032714844,
+            221.77040100097656,
+            864.2177124023438
+          ]
+        }
+      ],
+      "person_mask_ratio": 0.526,
+      "detection_time_s": 1.53,
+      "segmentation_time_s": 3.43,
+      "clothing_parse": {
+        "model": "mattmdjaga/segformer_b2_clothes",
+        "classes": {
+          "0": {
+            "label": 0,
+            "name": "背景",
+            "pixels": 377063,
+            "pixel_ratio": 0.475226
+          },
+          "2": {
+            "label": 2,
+            "name": "头发",
+            "pixels": 21356,
+            "pixel_ratio": 0.026916
+          },
+          "4": {
+            "label": 4,
+            "name": "上衣",
+            "pixels": 184977,
+            "pixel_ratio": 0.233133
+          },
+          "6": {
+            "label": 6,
+            "name": "裤子",
+            "pixels": 182818,
+            "pixel_ratio": 0.230412
+          },
+          "8": {
+            "label": 8,
+            "name": "腰带",
+            "pixels": 3116,
+            "pixel_ratio": 0.003927
+          },
+          "9": {
+            "label": 9,
+            "name": "左鞋",
+            "pixels": 2176,
+            "pixel_ratio": 0.002742
+          },
+          "10": {
+            "label": 10,
+            "name": "右鞋",
+            "pixels": 55,
+            "pixel_ratio": 6.9e-05
+          },
+          "11": {
+            "label": 11,
+            "name": "面部",
+            "pixels": 13367,
+            "pixel_ratio": 0.016847
+          },
+          "14": {
+            "label": 14,
+            "name": "左臂",
+            "pixels": 1546,
+            "pixel_ratio": 0.001948
+          },
+          "15": {
+            "label": 15,
+            "name": "右臂",
+            "pixels": 1713,
+            "pixel_ratio": 0.002159
+          },
+          "16": {
+            "label": 16,
+            "name": "包",
+            "pixels": 5253,
+            "pixel_ratio": 0.006621
+          }
+        },
+        "garment_classes": {
+          "4": {
+            "label": 4,
+            "name": "上衣",
+            "pixels": 184977,
+            "pixel_ratio": 0.233133
+          },
+          "6": {
+            "label": 6,
+            "name": "裤子",
+            "pixels": 182818,
+            "pixel_ratio": 0.230412
+          },
+          "8": {
+            "label": 8,
+            "name": "腰带",
+            "pixels": 3116,
+            "pixel_ratio": 0.003927
+          },
+          "9": {
+            "label": 9,
+            "name": "左鞋",
+            "pixels": 2176,
+            "pixel_ratio": 0.002742
+          },
+          "10": {
+            "label": 10,
+            "name": "右鞋",
+            "pixels": 55,
+            "pixel_ratio": 6.9e-05
+          },
+          "16": {
+            "label": 16,
+            "name": "包",
+            "pixels": 5253,
+            "pixel_ratio": 0.006621
+          }
+        },
+        "garment_pixel_ratio": 0.476904,
+        "parse_time_s": 1.12
+      }
+    },
+    {
+      "image": "4.jpg",
+      "size": [
+        563,
+        1441
+      ],
+      "detections": [
+        {
+          "name": "person",
+          "score": 0.9987156391143799,
+          "box": [
+            30.497407913208008,
+            24.93393325805664,
+            497.7270202636719,
+            1397.9449462890625
+          ]
+        }
+      ],
+      "person_mask_ratio": 0.473,
+      "detection_time_s": 1.68,
+      "segmentation_time_s": 3.36,
+      "clothing_parse": {
+        "model": "mattmdjaga/segformer_b2_clothes",
+        "classes": {
+          "0": {
+            "label": 0,
+            "name": "背景",
+            "pixels": 441089,
+            "pixel_ratio": 0.543693
+          },
+          "2": {
+            "label": 2,
+            "name": "头发",
+            "pixels": 10908,
+            "pixel_ratio": 0.013445
+          },
+          "3": {
+            "label": 3,
+            "name": "太阳镜",
+            "pixels": 1450,
+            "pixel_ratio": 0.001787
+          },
+          "4": {
+            "label": 4,
+            "name": "上衣",
+            "pixels": 155005,
+            "pixel_ratio": 0.191062
+          },
+          "6": {
+            "label": 6,
+            "name": "裤子",
+            "pixels": 162059,
+            "pixel_ratio": 0.199756
+          },
+          "8": {
+            "label": 8,
+            "name": "腰带",
+            "pixels": 48,
+            "pixel_ratio": 5.9e-05
+          },
+          "9": {
+            "label": 9,
+            "name": "左鞋",
+            "pixels": 5117,
+            "pixel_ratio": 0.006307
+          },
+          "10": {
+            "label": 10,
+            "name": "右鞋",
+            "pixels": 6977,
+            "pixel_ratio": 0.0086
+          },
+          "11": {
+            "label": 11,
+            "name": "面部",
+            "pixels": 9570,
+            "pixel_ratio": 0.011796
+          },
+          "14": {
+            "label": 14,
+            "name": "左臂",
+            "pixels": 593,
+            "pixel_ratio": 0.000731
+          },
+          "16": {
+            "label": 16,
+            "name": "包",
+            "pixels": 18467,
+            "pixel_ratio": 0.022763
+          }
+        },
+        "garment_classes": {
+          "3": {
+            "label": 3,
+            "name": "太阳镜",
+            "pixels": 1450,
+            "pixel_ratio": 0.001787
+          },
+          "4": {
+            "label": 4,
+            "name": "上衣",
+            "pixels": 155005,
+            "pixel_ratio": 0.191062
+          },
+          "6": {
+            "label": 6,
+            "name": "裤子",
+            "pixels": 162059,
+            "pixel_ratio": 0.199756
+          },
+          "8": {
+            "label": 8,
+            "name": "腰带",
+            "pixels": 48,
+            "pixel_ratio": 5.9e-05
+          },
+          "9": {
+            "label": 9,
+            "name": "左鞋",
+            "pixels": 5117,
+            "pixel_ratio": 0.006307
+          },
+          "10": {
+            "label": 10,
+            "name": "右鞋",
+            "pixels": 6977,
+            "pixel_ratio": 0.0086
+          },
+          "16": {
+            "label": 16,
+            "name": "包",
+            "pixels": 18467,
+            "pixel_ratio": 0.022763
+          }
+        },
+        "garment_pixel_ratio": 0.430334,
+        "parse_time_s": 1.12
+      }
+    },
+    {
+      "image": "5.jpg",
+      "size": [
+        540,
+        1350
+      ],
+      "detections": [
+        {
+          "name": "person",
+          "score": 0.9961054921150208,
+          "box": [
+            29.92177963256836,
+            24.633872985839844,
+            486.2519226074219,
+            1229.255859375
+          ]
+        },
+        {
+          "name": "person",
+          "score": 0.8399657607078552,
+          "box": [
+            1.4298934936523438,
+            353.4220275878906,
+            52.79571533203125,
+            800.740966796875
+          ]
+        }
+      ],
+      "person_mask_ratio": 0.4996,
+      "detection_time_s": 1.59,
+      "segmentation_time_s": 3.25,
+      "clothing_parse": {
+        "model": "mattmdjaga/segformer_b2_clothes",
+        "classes": {
+          "0": {
+            "label": 0,
+            "name": "背景",
+            "pixels": 388937,
+            "pixel_ratio": 0.533521
+          },
+          "2": {
+            "label": 2,
+            "name": "头发",
+            "pixels": 9195,
+            "pixel_ratio": 0.012613
+          },
+          "4": {
+            "label": 4,
+            "name": "上衣",
+            "pixels": 179317,
+            "pixel_ratio": 0.245977
+          },
+          "6": {
+            "label": 6,
+            "name": "裤子",
+            "pixels": 119160,
+            "pixel_ratio": 0.163457
+          },
+          "9": {
+            "label": 9,
+            "name": "左鞋",
+            "pixels": 7836,
+            "pixel_ratio": 0.010749
+          },
+          "10": {
+            "label": 10,
+            "name": "右鞋",
+            "pixels": 2186,
+            "pixel_ratio": 0.002999
+          },
+          "11": {
+            "label": 11,
+            "name": "面部",
+            "pixels": 13115,
+            "pixel_ratio": 0.01799
+          },
+          "12": {
+            "label": 12,
+            "name": "左腿",
+            "pixels": 3472,
+            "pixel_ratio": 0.004763
+          },
+          "14": {
+            "label": 14,
+            "name": "左臂",
+            "pixels": 4852,
+            "pixel_ratio": 0.006656
+          },
+          "15": {
+            "label": 15,
+            "name": "右臂",
+            "pixels": 930,
+            "pixel_ratio": 0.001276
+          }
+        },
+        "garment_classes": {
+          "4": {
+            "label": 4,
+            "name": "上衣",
+            "pixels": 179317,
+            "pixel_ratio": 0.245977
+          },
+          "6": {
+            "label": 6,
+            "name": "裤子",
+            "pixels": 119160,
+            "pixel_ratio": 0.163457
+          },
+          "9": {
+            "label": 9,
+            "name": "左鞋",
+            "pixels": 7836,
+            "pixel_ratio": 0.010749
+          },
+          "10": {
+            "label": 10,
+            "name": "右鞋",
+            "pixels": 2186,
+            "pixel_ratio": 0.002999
+          }
+        },
+        "garment_pixel_ratio": 0.423182,
+        "parse_time_s": 1.08
+      }
+    }
+  ]
+}
